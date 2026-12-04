@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>จับสลากปีใหม่ 2027 • อยู่บ้านดีไซน์</title>
+<link href="https://fonts.googleapis.com/css2?family=Mali:wght@500;700&family=Noto+Sans+Thai:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--sky:#dcecfb;--sky2:#bcd9f5;--bg:#f4f9ff;--card:#fff;--ink:#2f3140;--mute:#6a6f85;--pink:#f59bb5;--pink-soft:#fde3ec;--pink-ink:#c2456f;--line:#d5e3f3;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--sky:#1d2b44;--sky2:#2a4167;--bg:#141b2b;--card:#1f2940;--ink:#eef2fb;--mute:#a4adc6;--pink-soft:#4a2a3a;--pink-ink:#ffb3cc;--line:#33425f;color-scheme:dark}}
+:root[data-theme="dark"]{--sky:#1d2b44;--sky2:#2a4167;--bg:#141b2b;--card:#1f2940;--ink:#eef2fb;--mute:#a4adc6;--pink-soft:#4a2a3a;--pink-ink:#ffb3cc;--line:#33425f;color-scheme:dark}
+html{height:100%}*{box-sizing:border-box}
+body{margin:0;min-height:100%;background:var(--bg);color:var(--ink);font-family:"Noto Sans Thai",system-ui,sans-serif;line-height:1.6}
+.hero{background:linear-gradient(180deg,var(--sky2),var(--sky) 70%,var(--bg));padding:28px 18px 40px;text-align:center}
+.hero h1{font-family:"Mali","Noto Sans Thai",cursive;font-size:clamp(2rem,7vw,3rem);margin:0;line-height:1.2}
+.hero h1 b{color:var(--pink-ink)}
+.hero p{margin:6px 0 0;color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}
+.chip{background:var(--card);border:1.5px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.92rem;font-weight:600}
+.chip.pk{background:var(--pink-soft);border-color:var(--pink);color:var(--pink-ink)}
+main{max-width:520px;margin:-18px auto 0;padding:0 16px 40px}
+.card{background:var(--card);border:2px solid var(--pink);border-radius:26px;padding:26px 22px;text-align:center}
+.who{font-family:"Mali",sans-serif;font-size:1.4rem;font-weight:700}
+.big{font-family:"Mali",sans-serif;font-weight:700;font-size:7rem;line-height:1.1;color:var(--pink-ink);min-height:8rem}
+.big.spin{color:var(--mute);animation:tick .12s infinite}
+@keyframes tick{50%{transform:scale(.94)}}
+.res{font-size:1.5rem;font-weight:700;min-height:2.4rem;margin-bottom:12px}
+button{font:inherit;font-weight:700;border:0;border-radius:999px;padding:11px 24px;cursor:pointer;background:var(--pink);color:#3a1020}
+button.g{background:transparent;border:2px solid var(--line);color:var(--ink)}
+button:focus-visible{outline:3px solid var(--pink-ink);outline-offset:2px}
+.note{font-size:.9rem;color:var(--mute);margin:12px 0 0}
+.list{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:14px 0 0}
+.list span{background:var(--sky);border-radius:99px;padding:4px 14px;font-weight:600}
+.err{color:var(--pink-ink);font-weight:700}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <h1>จับสลากปีใหม่ <b>2027</b></h1>
+  <p>ปิ้งไปลุ้นไป ข้ามปีด้วยกัน — จับสลากระบบ Buddy</p>
+  <div class="chips">
+    <span class="chip">31 ธ.ค. 69 • 18.00–00.00 น.</span>
+    <span class="chip">@อยู่บ้านดีไซน์</span>
+    <span class="chip pk">งบไม่เกิน 570 บาท</span>
+  </div>
+</header>
+<main><div class="card" id="v"></div></main>
+<script>
+var D=[{"n": "ยายใจ", "c": 0, "k": "9e119b1338"}, {"n": "แม่มะลิ", "c": 2, "k": "ad23a87dc6"}, {"n": "พ่อกฤษ", "c": 5, "k": "54a66fd50a"}, {"n": "แม่จอย", "c": 5, "k": "46a6e12dcc"}, {"n": "พี่กาน", "c": 15, "k": "368a8f561a"}, {"n": "พี่เจษ", "c": 1, "k": "36917e1417"}, {"n": "พี่จูเนีย", "c": 4, "k": "063088cade"}, {"n": "น้องเจน", "c": 8, "k": "5aabf0c2b5"}, {"n": "น้องมด", "c": 3, "k": "d57653453b"}];
+function $(i){return document.getElementById(i)}
+async function sha(s){var b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(s));return new Uint8Array(b)}
+function hex(u){return Array.prototype.map.call(u,function(x){return("0"+x.toString(16)).slice(-2)}).join("")}
+function intro(msg){
+  $("v").innerHTML='<div class="who">ลิงก์จับสลากเป็นของใครของมัน</div><p class="note">ผู้จัดส่งลิงก์ส่วนตัวให้แต่ละคนทาง LINE เปิดลิงก์ของตัวเองเพื่อจับสลาก ไม่มีใครรู้ผลของคนอื่น</p>'+(msg?'<p class="err"></p>':'')+'<div class="list"></div>';
+  if(msg)$("v").querySelector(".err").textContent=msg;
+  var l=$("v").querySelector(".list");D.forEach(function(d,i){var s=document.createElement("span");s.textContent=(i+1)+" "+d.n;l.appendChild(s)});
+}
+async function route(){
+  var m=/^#p([1-9])-([0-9a-f]{10})$/.exec(location.hash);
+  if(!m){intro("");return}
+  var id=+m[1],t=m[2],d=D[id-1];
+  var ch=hex(await sha("chk:"+id+":"+t)).slice(0,10);
+  if(!d||ch!==d.k){intro("ลิงก์นี้ไม่ถูกต้อง ขอลิงก์ใหม่จากผู้จัดอีกครั้งค่ะ");return}
+  var b=(await sha(id+":"+t))[0]&15,target=d.c^b,busy=false;
+  function home(again){
+    $("v").innerHTML='<div class="who"></div><div class="big" id="big">?</div><div class="res" id="res"></div><button id="go"></button><p class="note" id="nt"></p>';
+    $("v").querySelector(".who").textContent="สวัสดี "+d.n+" 🎁";
+    $("go").textContent=again?"ดูผลของฉันอีกครั้ง":"จับสลากเลย";
+    $("nt").textContent=again?"ดูคนเดียวเท่านั้นนะคะ":"กดแล้วจะเห็นเลขของคุณทันที ลิงก์นี้ใช้ได้เฉพาะคุณ";
+    $("go").onclick=draw;
+  }
+  function draw(){
+    if(busy)return;busy=true;$("go").style.display="none";$("big").className="big spin";var n=0;
+    var tm=setInterval(function(){$("big").textContent=1+Math.floor(Math.random()*D.length);
+      if(++n>=10){clearInterval(tm);$("big").className="big";$("big").textContent=target+1;
+        $("res").textContent="Buddy ของคุณคือ "+D[target].n;$("nt").textContent="จดไว้แล้วกดซ่อนผล ห้ามบอกใครนะคะ 🤫";
+        var h=document.createElement("button");h.className="g";h.textContent="ซ่อนผล";h.onclick=function(){busy=false;home(true)};
+        $("v").insertBefore(h,$("nt"));}},110);
+  }
+  home(false);
+}
+window.addEventListener("hashchange",route);route();
+</script>
+</body>
+</html>
